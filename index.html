@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ankit Jain Classes – Excellence in Education</title>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Fraunces:ital,wght@0,700;0,900;1,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --primary:#4f35e8; --primary-light:#ede9ff;
+    --secondary:#ff6b35; --green:#00c07f;
+    --white:#fff; --off-white:#f8f7ff;
+    --text:#0f0b2d; --text-muted:#6b6b8a; --border:#e8e5ff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Plus Jakarta Sans',sans-serif;background:#fff;color:var(--text);overflow-x:hidden}
+
+  nav{position:fixed;top:0;width:100%;z-index:100;padding:0 5%;height:70px;display:flex;justify-content:space-between;align-items:center;background:rgba(255,255,255,0.93);backdrop-filter:blur(14px);border-bottom:1px solid var(--border);box-shadow:0 2px 20px rgba(79,53,232,.07)}
+  .nav-logo{display:flex;align-items:center;gap:10px}
+  .nav-logo-icon{width:36px;height:36px;border-radius:9px;background:linear-gradient(135deg,#4f35e8,#7c5dfa);display:flex;align-items:center;justify-content:center;font-size:1rem;box-shadow:0 4px 12px rgba(79,53,232,.35)}
+  .nav-logo-text{font-family:'Fraunces',serif;font-size:1.2rem;font-weight:900;color:var(--primary)}
+  .nav-logo-text span{color:var(--text)}
+  .nav-right{display:flex;align-items:center;gap:10px}
+  .nav-phone{font-size:.82rem;font-weight:600;color:var(--text-muted)}
+  .nav-cta{background:linear-gradient(135deg,#4f35e8,#7c5dfa);color:#fff;text-decoration:none;font-weight:700;font-size:.83rem;padding:10px 20px;border-radius:50px;box-shadow:0 4px 16px rgba(79,53,232,.35);transition:transform .2s,box-shadow .2s;white-space:nowrap}
+  .nav-cta:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(79,53,232,.45)}
+
+  .hero{min-height:100vh;background:linear-gradient(145deg,#f0edff 0%,#fff8f5 50%,#edfff7 100%);display:flex;align-items:center;padding:100px 5% 60px;position:relative;overflow:hidden}
+  .blob{position:absolute;border-radius:50%;filter:blur(80px);pointer-events:none}
+  .b1{width:500px;height:500px;background:rgba(79,53,232,.12);top:-100px;right:-100px}
+  .b2{width:350px;height:350px;background:rgba(255,107,53,.1);bottom:-80px;left:-80px}
+  .hero-inner{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;max-width:1200px;margin:0 auto;width:100%;position:relative;z-index:2}
+
+  .badge{display:inline-flex;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--border);color:var(--primary);font-size:.75rem;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:7px 16px;border-radius:50px;margin-bottom:22px;box-shadow:0 2px 12px rgba(79,53,232,.1);animation:fadeUp .7s ease both}
+  .dot-g{width:7px;height:7px;border-radius:50%;background:var(--green)}
+  .hero h1{font-family:'Fraunces',serif;font-size:clamp(2.5rem,5vw,4rem);font-weight:900;line-height:1.1;margin-bottom:18px;animation:fadeUp .7s .1s ease both}
+  .hero h1 em{font-style:italic;background:linear-gradient(135deg,#4f35e8,#ff6b35);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+  .hero-sub{font-size:1rem;color:var(--text-muted);line-height:1.8;max-width:460px;margin-bottom:34px;animation:fadeUp .7s .2s ease both}
+  .hero-btns{display:flex;gap:12px;flex-wrap:wrap;animation:fadeUp .7s .3s ease both}
+
+  .btn-wa{display:flex;align-items:center;gap:8px;background:#25D366;color:#fff;text-decoration:none;font-weight:700;font-size:.93rem;padding:14px 26px;border-radius:50px;transition:transform .2s,box-shadow .2s;box-shadow:0 4px 20px rgba(37,211,102,.35)}
+  .btn-wa:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(37,211,102,.5)}
+  .btn-call{display:flex;align-items:center;gap:8px;background:#fff;color:var(--primary);text-decoration:none;font-weight:700;font-size:.93rem;padding:14px 26px;border-radius:50px;border:2px solid var(--primary);transition:transform .2s,background .2s,color .2s;box-shadow:0 4px 16px rgba(79,53,232,.12)}
+  .btn-call:hover{background:var(--primary);color:#fff;transform:translateY(-3px)}
+
+  .hero-visual{animation:fadeUp .7s .15s ease both;position:relative}
+  .hero-card{background:#fff;border-radius:24px;padding:32px;box-shadow:0 20px 60px rgba(79,53,232,.15);border:1px solid var(--border);position:relative;overflow:hidden}
+  .hero-card::before{content:'';position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,#4f35e8,#ff6b35,#00c07f)}
+  .hc-top{display:flex;align-items:center;gap:13px;margin-bottom:24px}
+  .hc-av{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#4f35e8,#7c5dfa);display:flex;align-items:center;justify-content:center;font-size:1.5rem;flex-shrink:0}
+  .hc-name{font-weight:800;font-size:1.05rem}
+  .hc-role{font-size:.8rem;color:var(--text-muted);margin-top:2px}
+  .hc-stars{color:#ffc53d;font-size:.82rem;margin-top:3px}
+  .hc-subjects{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-bottom:22px}
+  .hc-subj{background:var(--off-white);border-radius:10px;padding:11px 13px;font-size:.8rem;font-weight:600;display:flex;align-items:center;gap:7px;border:1px solid var(--border)}
+  .hc-bottom{display:flex;justify-content:space-between;background:var(--primary-light);border-radius:12px;padding:13px 16px}
+  .hc-stat{text-align:center}
+  .hc-sn{font-family:'Fraunces',serif;font-size:1.4rem;font-weight:900;color:var(--primary)}
+  .hc-sl{font-size:.68rem;color:var(--text-muted);margin-top:2px}
+  .fb{position:absolute;background:#fff;border-radius:12px;padding:9px 14px;box-shadow:0 8px 24px rgba(0,0,0,.12);font-size:.76rem;font-weight:700;display:flex;align-items:center;gap:7px;border:1px solid var(--border)}
+  .fb1{top:-16px;right:24px;color:var(--green)}
+  .fb2{bottom:-16px;left:16px;color:var(--secondary)}
+
+  .stats-strip{background:linear-gradient(135deg,#4f35e8,#7c5dfa)}
+  .stats-inner{display:flex;justify-content:center;flex-wrap:wrap;max-width:1200px;margin:0 auto}
+  .stat-item{text-align:center;padding:34px 44px;border-right:1px solid rgba(255,255,255,.15);flex:1;min-width:140px}
+  .stat-item:last-child{border-right:none}
+  .sn{font-family:'Fraunces',serif;font-size:2.5rem;font-weight:900;color:#fff;line-height:1}
+  .sl{font-size:.78rem;color:rgba(255,255,255,.7);margin-top:5px;font-weight:500}
+
+  section{padding:80px 5%}
+  .si{max-width:1200px;margin:0 auto}
+  .tag{display:inline-block;background:var(--primary-light);color:var(--primary);font-size:.7rem;font-weight:800;letter-spacing:2px;text-transform:uppercase;padding:6px 13px;border-radius:50px;margin-bottom:14px}
+  .sec-t{font-family:'Fraunces',serif;font-size:clamp(1.9rem,4vw,2.8rem);font-weight:900;line-height:1.15;margin-bottom:12px}
+  .sec-d{color:var(--text-muted);max-width:540px;line-height:1.8;font-size:.98rem}
+
+  .cls-sec{background:var(--off-white)}
+  .cls-sec .si{text-align:center}
+  .cls-sec .sec-d{margin:0 auto}
+  .classes-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:44px}
+  .class-card{background:#fff;border-radius:18px;padding:28px 16px;text-align:center;border:2px solid var(--border);transition:transform .25s,border-color .25s,box-shadow .25s;position:relative;overflow:hidden}
+  .class-card::after{content:'';position:absolute;top:0;left:0;right:0;height:4px;opacity:0;transition:opacity .25s}
+  .class-card:nth-child(1)::after,.class-card:nth-child(6)::after{background:linear-gradient(90deg,#4f35e8,#7c5dfa)}
+  .class-card:nth-child(2)::after,.class-card:nth-child(7)::after{background:linear-gradient(90deg,#ff6b35,#ff9a5e)}
+  .class-card:nth-child(3)::after,.class-card:nth-child(8)::after{background:linear-gradient(90deg,#00c07f,#00e59b)}
+  .class-card:nth-child(4)::after,.class-card:nth-child(9)::after{background:linear-gradient(90deg,#ffc53d,#ffdb80)}
+  .class-card:nth-child(5)::after,.class-card:nth-child(10)::after{background:linear-gradient(90deg,#e84f8a,#f97ab8)}
+  .class-card:hover{transform:translateY(-8px);border-color:var(--primary);box-shadow:0 16px 40px rgba(79,53,232,.15)}
+  .class-card:hover::after{opacity:1}
+  .cls-num{font-family:'Fraunces',serif;font-size:3rem;font-weight:900;line-height:1;background:linear-gradient(135deg,#4f35e8,#ff6b35);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+  .cls-lbl{font-size:.76rem;color:var(--text-muted);margin-top:7px;font-weight:600}
+
+  .subj-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-top:44px}
+  .subj-card{background:#fff;border:1.5px solid var(--border);border-radius:14px;padding:20px;display:flex;align-items:center;gap:13px;transition:border-color .2s,transform .2s,box-shadow .2s;box-shadow:0 4px 20px rgba(79,53,232,.07)}
+  .subj-card:hover{border-color:var(--primary);transform:translateY(-4px);box-shadow:0 12px 30px rgba(79,53,232,.12)}
+  .sic{width:42px;height:42px;border-radius:11px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:1.2rem}
+  .ic1{background:#ede9ff}.ic2{background:#fff0eb}.ic3{background:#e6fff5}.ic4{background:#fffbeb}.ic5{background:#ffe8f5}.ic6{background:#e8f4ff}
+  .subj-n{font-weight:700;font-size:.93rem}
+  .subj-d{font-size:.76rem;color:var(--text-muted);margin-top:2px}
+
+  .tut-sec{background:linear-gradient(145deg,#f0edff,#fff8f5)}
+  .tut-inner{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+  .tut-feats{margin-top:32px;display:flex;flex-direction:column;gap:14px}
+  .feat{display:flex;align-items:flex-start;gap:14px;background:#fff;border-radius:14px;padding:18px;border:1.5px solid var(--border);box-shadow:0 2px 16px rgba(79,53,232,.06);transition:transform .2s,box-shadow .2s}
+  .feat:hover{transform:translateX(6px);box-shadow:0 6px 24px rgba(79,53,232,.12)}
+  .fic{width:44px;height:44px;border-radius:12px;flex-shrink:0;display:flex;align-items:center;justify-content:center;font-size:1.1rem}
+  .fi1{background:#ede9ff}.fi2{background:#fff0eb}.fi3{background:#e6fff5}.fi4{background:#fffbeb}
+  .fh{font-size:.92rem;font-weight:700;margin-bottom:3px}
+  .fp{font-size:.8rem;color:var(--text-muted);line-height:1.5}
+  .tut-vis-wrap{position:relative}
+  .tut-vis{background:linear-gradient(135deg,#4f35e8,#7c5dfa);border-radius:26px;padding:44px 36px;text-align:center;color:#fff;box-shadow:0 24px 60px rgba(79,53,232,.3)}
+  .tv-em{font-size:4rem;margin-bottom:18px;display:block;animation:bounce 2.5s ease-in-out infinite}
+  .tv-t{font-family:'Fraunces',serif;font-size:1.75rem;font-weight:900;margin-bottom:9px}
+  .tv-d{color:rgba(255,255,255,.72);font-size:.88rem;line-height:1.7;margin-bottom:24px}
+  .tv-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:7px}
+  .tvc{display:inline-flex;align-items:center;gap:7px;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);border-radius:50px;padding:7px 15px;font-size:.8rem;font-weight:600;color:#fff}
+  .tut-fl{position:absolute;right:-18px;top:24px;background:#fff;border-radius:14px;padding:14px 18px;box-shadow:0 12px 30px rgba(0,0,0,.12);border:1px solid var(--border);text-align:center;animation:floatY 3s ease-in-out infinite}
+  .tfn{font-family:'Fraunces',serif;font-size:1.7rem;font-weight:900;color:var(--primary)}
+  .tfl{font-size:.7rem;color:var(--text-muted);font-weight:600}
+
+  .cta-sec{background:#0f0b2d;text-align:center;padding:90px 5%;position:relative;overflow:hidden}
+  .cta-sec::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 50% 50%,rgba(79,53,232,.3) 0%,transparent 70%);pointer-events:none}
+  .cta-sec .tag{background:rgba(79,53,232,.2);color:#a78bfa}
+  .cta-sec .sec-t{color:#fff;margin:0 auto 14px}
+  .cta-sec .sec-d{color:rgba(255,255,255,.58);margin:0 auto 44px}
+  .cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;position:relative;z-index:2}
+  .btn-cw{display:flex;align-items:center;gap:8px;background:transparent;color:#fff;text-decoration:none;font-weight:700;font-size:.93rem;padding:14px 26px;border-radius:50px;border:2px solid rgba(255,255,255,.4);transition:transform .2s,background .2s}
+  .btn-cw:hover{background:rgba(255,255,255,.1);border-color:#fff;transform:translateY(-3px)}
+
+  footer{background:#06040f;padding:28px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px;border-top:1px solid rgba(255,255,255,.05)}
+  .fl{font-family:'Fraunces',serif;color:#fff;font-size:1.05rem;font-weight:900}
+  .fl span{color:#7c5dfa}
+  .ft{color:rgba(255,255,255,.32);font-size:.78rem}
+  .fc{font-size:.82rem;color:rgba(255,255,255,.5)}
+  .fc a{color:#a78bfa;text-decoration:none;font-weight:600}
+
+  @keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+  @keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+
+  @media(max-width:900px){.hero-inner{grid-template-columns:1fr}.hero-visual{display:none}.tut-inner{grid-template-columns:1fr}.tut-fl{display:none}}
+  @media(max-width:600px){.classes-grid{grid-template-columns:repeat(2,1fr)}.stat-item{border-right:none;border-bottom:1px solid rgba(255,255,255,.15);padding:22px}.nav-phone{display:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">
+    <div class="nav-logo-icon">🎓</div>
+    <div class="nav-logo-text">Ankit Jain <span>Classes</span></div>
+  </div>
+  <div class="nav-right">
+    <span class="nav-phone">📞 +91 89547 48840</span>
+    <a class="nav-cta" href="https://wa.me/918954748840?text=Hello%2C%20I%20am%20interested%20in%20joining%20Ankit%20Jain%20Classes!" target="_blank">💬 Contact Now</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="blob b1"></div>
+  <div class="blob b2"></div>
+  <div class="hero-inner">
+    <div>
+      <div class="badge"><span class="dot-g"></span> Trusted Home Tutor · Classes 1–10</div>
+      <h1>Where Students <em>Learn,</em> Grow &amp; Excel</h1>
+      <p class="hero-sub">Expert, personalised coaching for Classes 1 to 10 — available at your home. Build confidence, master concepts, and score your best.</p>
+      <div class="hero-btns">
+        <a class="btn-wa" href="https://wa.me/918954748840?text=Hello%2C%20I%20am%20interested%20in%20joining%20Ankit%20Jain%20Classes!" target="_blank">💬 Contact on WhatsApp</a>
+        <a class="btn-call" href="tel:+918954748840">📞 Call Now</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="fb fb1">✅ Home Tuitions Available</div>
+      <div class="hero-card">
+        <div class="hc-top">
+          <div class="hc-av">👨‍🏫</div>
+          <div>
+            <div class="hc-name">Ankit Jain Sir</div>
+            <div class="hc-role">Expert Tutor · Classes 1–10</div>
+            <div class="hc-stars">★★★★★ 5.0</div>
+          </div>
+        </div>
+        <div class="hc-subjects">
+          <div class="hc-subj">➗ Mathematics</div>
+          <div class="hc-subj">🔬 Science</div>
+          <div class="hc-subj">📚 English</div>
+          <div class="hc-subj">🌍 Social Studies</div>
+        </div>
+        <div class="hc-bottom">
+          <div class="hc-stat"><div class="hc-sn">5+</div><div class="hc-sl">Years Exp.</div></div>
+          <div class="hc-stat"><div class="hc-sn">500+</div><div class="hc-sl">Students</div></div>
+          <div class="hc-stat"><div class="hc-sn">10</div><div class="hc-sl">Classes</div></div>
+        </div>
+      </div>
+      <div class="fb fb2">🏠 At Your Doorstep</div>
+    </div>
+  </div>
+</section>
+
+<div class="stats-strip">
+  <div class="stats-inner">
+    <div class="stat-item"><div class="sn">5+</div><div class="sl">Years Experience</div></div>
+    <div class="stat-item"><div class="sn">500+</div><div class="sl">Students Taught</div></div>
+    <div class="stat-item"><div class="sn">1–10</div><div class="sl">Classes Covered</div></div>
+    <div class="stat-item"><div class="sn">🏠</div><div class="sl">Home Tuitions</div></div>
+  </div>
+</div>
+
+<section class="cls-sec">
+  <div class="si">
+    <div class="tag">Who We Teach</div>
+    <div class="sec-t">All Classes, One Tutor</div>
+    <p class="sec-d">From foundational learning in Class 1 to board-exam prep in Class 10 — full support at every stage.</p>
+    <div class="classes-grid">
+      <div class="class-card"><div class="cls-num">1</div><div class="cls-lbl">Class One</div></div>
+      <div class="class-card"><div class="cls-num">2</div><div class="cls-lbl">Class Two</div></div>
+      <div class="class-card"><div class="cls-num">3</div><div class="cls-lbl">Class Three</div></div>
+      <div class="class-card"><div class="cls-num">4</div><div class="cls-lbl">Class Four</div></div>
+      <div class="class-card"><div class="cls-num">5</div><div class="cls-lbl">Class Five</div></div>
+      <div class="class-card"><div class="cls-num">6</div><div class="cls-lbl">Class Six</div></div>
+      <div class="class-card"><div class="cls-num">7</div><div class="cls-lbl">Class Seven</div></div>
+      <div class="class-card"><div class="cls-num">8</div><div class="cls-lbl">Class Eight</div></div>
+      <div class="class-card"><div class="cls-num">9</div><div class="cls-lbl">Class Nine</div></div>
+      <div class="class-card"><div class="cls-num">10</div><div class="cls-lbl">Class Ten</div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="si">
+    <div class="tag">Curriculum</div>
+    <div class="sec-t">Subjects We Offer</div>
+    <p class="sec-d">All core subjects taught with deep clarity, regular practice, and personalised attention.</p>
+    <div class="subj-grid">
+      <div class="subj-card"><div class="sic ic1">➗</div><div><div class="subj-n">Mathematics</div><div class="subj-d">Concepts + Problem Solving</div></div></div>
+      <div class="subj-card"><div class="sic ic2">🔬</div><div><div class="subj-n">Science</div><div class="subj-d">Physics, Chemistry &amp; Biology</div></div></div>
+      <div class="subj-card"><div class="sic ic3">📚</div><div><div class="subj-n">English</div><div class="subj-d">Grammar &amp; Literature</div></div></div>
+      <div class="subj-card"><div class="sic ic4">🌍</div><div><div class="subj-n">Social Studies</div><div class="subj-d">History, Civics &amp; Geography</div></div></div>
+      <div class="subj-card"><div class="sic ic5">⚗️</div><div><div class="subj-n">Chemistry</div><div class="subj-d">Reactions &amp; Applications</div></div></div>
+      <div class="subj-card"><div class="sic ic6">🔭</div><div><div class="subj-n">Physics</div><div class="subj-d">Theory &amp; Numericals</div></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="tut-sec">
+  <div class="si">
+    <div class="tut-inner">
+      <div>
+        <div class="tag">Home Tuitions</div>
+        <div class="sec-t">We Come Right to Your Door</div>
+        <p class="sec-d">No travel stress. Ankit Sir visits your home, creating a calm and focused learning space for your child.</p>
+        <div class="tut-feats">
+          <div class="feat"><div class="fic fi1">🏠</div><div><div class="fh">At Your Doorstep</div><div class="fp">Home visits across your area — maximum comfort for the student.</div></div></div>
+          <div class="feat"><div class="fic fi2">👤</div><div><div class="fh">1-on-1 Personalised Attention</div><div class="fp">Every session tailored to the child's unique pace and needs.</div></div></div>
+          <div class="feat"><div class="fic fi3">📅</div><div><div class="fh">Flexible Scheduling</div><div class="fp">Classes around your family's routine — weekdays or weekends.</div></div></div>
+          <div class="feat"><div class="fic fi4">📈</div><div><div class="fh">Regular Progress Reports</div><div class="fp">Parents kept informed about performance and improvement areas.</div></div></div>
+        </div>
+      </div>
+      <div class="tut-vis-wrap">
+        <div class="tut-fl"><div class="tfn">98%</div><div class="tfl">Satisfaction Rate</div></div>
+        <div class="tut-vis">
+          <span class="tv-em">📖</span>
+          <div class="tv-t">Ankit Jain Classes</div>
+          <p class="tv-d">Building confidence, clarity, and a love for learning — one student at a time.</p>
+          <div class="tv-chips">
+            <span class="tvc">🏠 Home Tuitions</span>
+            <span class="tvc">📚 All Subjects</span>
+            <span class="tvc">🎯 Classes 1–10</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-sec">
+  <div class="si">
+    <div class="tag">Get in Touch</div>
+    <div class="sec-t">Ready to Start Learning?</div>
+    <p class="sec-d">Book a free demo class today. We're just a message or call away!</p>
+    <div class="cta-btns">
+      <a class="btn-wa" href="https://wa.me/918954748840?text=Hello%2C%20I%20am%20interested%20in%20joining%20Ankit%20Jain%20Classes!" target="_blank">💬 Contact Now on WhatsApp</a>
+      <a class="btn-cw" href="tel:+918954748840">📞 Call Now: +91 89547 48840</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="fl">Ankit Jain <span>Classes</span></div>
+  <div class="ft">© 2025 Ankit Jain Classes. All rights reserved.</div>
+  <div class="fc">📱 <a href="tel:+918954748840">+91 89547 48840</a></div>
+</footer>
+
+</body>
+</html>
